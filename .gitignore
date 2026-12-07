@@ -1,1 +1,5 @@
-.env\n.venv/\n__pycache__/\n*.pyc\ndata/\n
+.env
+.venv/
+__pycache__/
+*.pyc
+data/
