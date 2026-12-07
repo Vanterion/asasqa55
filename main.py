@@ -100,6 +100,8 @@ async def on_ready():
     if not auto_loop.is_running():
         auto_loop.change_interval(minutes=int(settings.get("minutes", 15)))
         auto_loop.start()
+    synced = await bot.tree.sync()
+    print("Synced " + str(len(synced)) + " slash commands")
     print("Ready as " + str(bot.user) + "; watching " + str(REPO))
 
 
